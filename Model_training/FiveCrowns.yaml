@@ -1,0 +1,9 @@
+path: ./DataSets
+
+train: Train/images
+
+val: Val/images
+
+nc: 12
+
+names: ['FiveCrowns_Model']
